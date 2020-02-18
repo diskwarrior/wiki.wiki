@@ -5,7 +5,7 @@ Page
 <summary>Lex - Celery</summary>
 <br>
 
-- [How to write tasks](https://local Host)
+- [How to write tasks](https://localhost)
 
 - How to use celery worker for asynchronous tasks
 
