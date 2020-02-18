@@ -4,7 +4,7 @@ Page
 <details>
 <summary>Lex - Celery</summary>
 <br>
-How to write tasks
-How to use celery worker for asynchronous tasks
-How to schedule celery tasks
+- How to write tasks
+- How to use celery worker for asynchronous tasks
+- How to schedule celery tasks
 </details>
